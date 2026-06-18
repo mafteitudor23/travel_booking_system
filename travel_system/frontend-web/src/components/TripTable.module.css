@@ -1,0 +1,81 @@
+.wrap {
+  overflow: auto;
+  max-height: 280px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--surface2);
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  font-weight: 500;
+}
+
+.table tbody td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  transition: background 0.1s;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* sold-out rows */
+.soldOut td {
+  background: var(--red-bg) !important;
+  color: var(--red) !important;
+}
+
+/* selected row */
+.selected td {
+  background: var(--accent-dim) !important;
+}
+
+/* clickable */
+.clickable {
+  cursor: pointer;
+}
+.clickable:not(.soldOut):not(.selected):hover td {
+  background: var(--surface2);
+}
+
+/* seats badge */
+.badge {
+  display: inline-block;
+  background: var(--green-dim);
+  color: var(--green);
+  border-radius: 4px;
+  padding: 1px 8px;
+  font-size: 11px;
+  font-weight: 500;
+  min-width: 30px;
+  text-align: center;
+}
+
+.badgeSoldOut {
+  background: var(--red-bg);
+  color: var(--red);
+  border: 1px solid var(--red-border);
+}
+
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+  font-style: italic;
+}

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node / React
+node_modules/
+dist/
+.vite/
+
+# Java / Gradle
+.gradle/
+build/
+*.class
+
+# Config / secrets
+config.properties
+.env
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.iml
